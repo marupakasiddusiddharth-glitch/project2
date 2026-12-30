@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Siddu Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">siddu<span>store</span></a>
+        <a href="products.html" class="nav-link">Continue Shopping</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <form class="auth-card" onsubmit="handleLogin(event)">
+        <h1>Welcome Back!</h1>
+        <p>Sign in to your account</p>
+
+        <label for="email">Email Address</label>
+        <input id="email" type="email" placeholder="Enter your email" required>
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter your password" required minlength="6">
+
+        <button class="btn full-btn" type="submit">Sign In</button>
+        <p id="loginMessage" class="message"></p>
+
+        <p>New customer? <a href="#" onclick="showRegister(event)">Create an account</a></p>
+    </form>
+
+    <form class="auth-card hidden" id="registerForm" onsubmit="handleRegister(event)">
+        <h1>Create Account</h1>
+
+        <label for="regName">Full Name</label>
+        <input id="regName" required placeholder="Your name">
+
+        <label for="regEmail">Email Address</label>
+        <input id="regEmail" type="email" required placeholder="Your email">
+
+        <label for="regPassword">Password</label>
+        <input id="regPassword" type="password" required minlength="6" placeholder="Create a password">
+
+        <button class="btn full-btn">Register</button>
+        <p id="registerMessage" class="message"></p>
+        <p><a href="#" onclick="showLogin(event)">Back to Sign In</a></p>
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 Siddu Store</p>
+</footer>
+
+</body>
+</html>

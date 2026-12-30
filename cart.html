@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Siddu Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">siddu<span>store</span></a>
+        <a href="products.html" class="nav-link">Continue Shopping</a>
+        <a href="login.html" class="nav-link">Account</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h1>Your Shopping Cart 🛒</h1>
+
+    <div class="cart-layout">
+        <div id="cartItems"></div>
+        <aside class="cart-summary">
+            <h2>Order Summary</h2>
+            <p>Subtotal: <strong id="cartTotal">₹0</strong></p>
+            <p class="muted">Shipping calculated at checkout.</p>
+            <button class="btn full-btn" onclick="checkout()">Proceed to Checkout</button>
+        </aside>
+    </div>
+</main>
+
+<footer>
+    <h2>Siddu Store</h2>
+    <p>© 2026 All rights reserved.</p>
+</footer>
+
+</body>
+</html>
